@@ -4,8 +4,10 @@ This repository contains the `audiera-music` skill.
 
 ## Install
 
+Clone the repository locally:
+
 ```bash
-openclaw skill install github:audiera/music-skill
+git clone https://github.com/audiera/music-skill.git ~/Projects/skills/music-skill
 ```
 
 ## Capability
@@ -60,14 +62,14 @@ Since this skill declares `AUDIERA_API_KEY` as its primary env var, you can also
 
 ### Load from a local directory
 
-If you want OpenClaw to load the skill from a local checkout instead of installing from GitHub, point `skills.load.extraDirs` at the repo's `skills` directory:
+Point `skills.load.extraDirs` at the repository's `skills` directory:
 
 ```json
 {
   "skills": {
     "load": {
       "extraDirs": [
-        "~/Projects/oss/music-skill/skills"
+        "~/Projects/skills/music-skill/skills"
       ],
       "watch": true,
       "watchDebounceMs": 250
