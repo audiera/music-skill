@@ -133,6 +133,19 @@ Polling rules:
 }
 ```
 
+## Output Rules
+
+After a successful completed music task:
+- Use the returned `data.music` or `data.musics` objects as the source of truth
+- Return the generated song result directly from the API response
+- Do not invent song titles, URLs, durations, or file links
+- Prefer `data.musics` when present
+- If `data.musics` contains multiple songs, return all generated songs in a clear list
+- If only `data.music` is present, return that single song
+- When available, include the real title, URL, and duration from the API response
+- Do not replace the generated result with a summary that omits the actual song links
+- Do not stop at `taskId`; the user-facing answer should be based on the completed polling result
+
 ## Error Handling
 
 If the API returns `success: false`, show the `message` field to the user. Common errors:

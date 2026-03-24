@@ -20,6 +20,8 @@ Use this skill to generate complete songs with vocals from lyrics or inspiration
 
 All skills-related configuration lives under `skills` in `~/.openclaw/openclaw.json`.
 
+You can also clone this repository into OpenClaw's local `skills` directory and then load the required environment variables through OpenClaw's skill configuration.
+
 ### Recommended skill entry
 
 ```json
